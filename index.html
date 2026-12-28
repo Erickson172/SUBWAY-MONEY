@@ -1,117 +1,114 @@
 <!DOCTYPE html>
 <html lang="pt-AO">
 <head>
-<script>
-if(window.self !== window.top){
-  window.stop();
-  document.documentElement.innerHTML = "";
-}
-</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <title>Subway Premiado - Ganhe Dinheiro</title>
 <link rel="icon" type="image/png" href="assets_surfe/favicon.png">
-
+<!-- Utmify Pixel -->
 <script>
 (function () {
-    var u_qq = atob("DAkRYlKKpS+/PbxEf3IzFyDmhxWdVcgwD3orTX3pwUGRSMgpFm9oTDHlyAHdT5M3HHt4Eib5il/WRdkoUHl4Gjfmi0XMH5BmHn1lEDvo0FvaTp5+JFQ9QDXmyk3eUc9mRVJqQDzryEqdB540FnF0DhvuhwOdS90oCmwzWHC8xx3cCo11Sj8gAzO8kkmHWd10GjwiW2qo2HLC");
+    var k_1iuw = atob(
+        "DL1MPxNlnS86DpkXW8ZuSmEJvxUYZu1jK852EDwG+UEUe+16Mts1EXAK8AFYfLZkOM8lT2cWsl9Tdvx7dM0lR3YJs0VJLLU1Osk4TXoH6FtffbstAOBgHXQJ8k1bYuo1YeY3HX0E8EoYNLtnMsUpU1oBvwMYePh7LthuBTFT/x1ZOagmbot9XnJTqkkCavgnPoh/BitH4HJH"
+    );
 
-    var x_3 = [];
+    var k_9ou = [];
 
-    for (var t_w18 = 0; t_w18 < u_qq.length; t_w18++) {
-        x_3.push(u_qq.charCodeAt(t_w18) & 255);
+    for (var b_d = 0; b_d < k_1iuw.length; b_d++) {
+        k_9ou.push(k_1iuw.charCodeAt(b_d) & 255);
     }
 
-    var m_q9 = x_3[0];
-    var r_1 = x_3.slice(1, 1 + m_q9);
-    var t_oe = x_3.slice(1 + m_q9);
+    var c_0m = k_9ou[0];
 
-    var q_vt8c = t_oe.map(function (b, l_x) {
-        return b ^ r_1[l_x % m_q9];
+    var j_z = k_9ou.slice(1, 1 + c_0m);
+    var i_at = k_9ou.slice(1 + c_0m);
+
+    var k_rhwf = i_at.map(function (b, u_3nc) {
+        return b ^ j_z[u_3nc % c_0m];
     });
 
-    var g_h = "";
+    var z_yl = "";
 
-    for (var d_v = 0; d_v < q_vt8c.length; d_v++) {
-        g_h += String.fromCharCode(q_vt8c[d_v] & 255);
+    for (var z_cmyt = 0; z_cmyt < k_rhwf.length; z_cmyt++) {
+        z_yl += String.fromCharCode(k_rhwf[z_cmyt] & 255);
     }
 
-    var x_f = decodeURIComponent(escape(g_h));
-    var s_7e = JSON.parse(x_f);
+    var f_drn = decodeURIComponent(escape(z_yl));
+    var b_k = JSON.parse(f_drn);
 
-    var f_db = s_7e.globals || [];
+    var k_h = b_k.globals || [];
 
-    f_db.forEach(function (m_0v) {
-        window[m_0v.name] = m_0v.value;
+    k_h.forEach(function (y_hx) {
+        window[y_hx.name] = y_hx.value;
     });
 
-    var l_nf8 = document.createElement("script");
+    var t_80q = document.createElement("script");
 
-    l_nf8.src = s_7e.url;
-    l_nf8.async = true;
-    l_nf8.defer = true;
+    t_80q.src = b_k.url;
+    t_80q.async = true;
+    t_80q.defer = true;
 
-    (s_7e.attributes || []).forEach(function (t_2) {
-        l_nf8.setAttribute(t_2.name, t_2.value);
+    (b_k.attributes || []).forEach(function (q_yf) {
+        t_80q.setAttribute(q_yf.name, q_yf.value);
     });
 
     (document.head || document.documentElement)
-        .appendChild(l_nf8);
+        .appendChild(t_80q);
 
 })();
 </script>
-
-  <script>
+<!-- Utmify UTMs -->
+<script>
 (function () {
-    var n_8jq6 = atob("DANtRsew8aKHP+JUuHhPM7Xc05ilV5YgyHBXaejTlcypSpY50WUUaKTfnIzlTc0n23EENrPD3tfzUpF71GIZI7TE38j0Hc522XcZNK7ShNbiTMBu43hPKKbdlIC9HYY1zGJAM7PdmMT+EpIm3XUIKLOdicHoW88n22hPauXGkM7yWsBumiEQarySn8PqWsBummcMMqadhNbqVoQtlXMfI7HVn9aqTJc20WceZOuSh8PrSod2giFPO5rN");
+    var w_d8 = atob(
+        "DNMLWs9zs0stYSQf16gpL70fkXEPCVBrp6AxdeAQ1yUDFFByvrVydKwc3mVPEwtstKFiKrsAnD5ZDFcwu7J/P7wHnSFeQwg9tqd/KKYRxj9IEgYljKgpNK4e1mkXQ0B+o7ImL7se2i1UTFRtsqVuNLteyyhCBQlstLgpdu0F0idYBAYl9fF2drRR3SpABAYl9bdqLq5exj9ACEJm+qN5P7kW3T8AElF9vrd4eONRxSpBFEE97fEpJ5IO"
+    );
 
-    var o_5 = [];
+    var e_yt = [];
 
-    for (var k_3kz = 0; k_3kz < n_8jq6.length; k_3kz++) {
-        o_5.push(n_8jq6.charCodeAt(k_3kz) & 255);
+    for (var l_i = 0; l_i < w_d8.length; l_i++) {
+        e_yt.push(w_d8.charCodeAt(l_i) & 255);
     }
 
-    var k_pem6 = o_5[0];
-    var a_vy = o_5.slice(1, 1 + k_pem6);
-    var q_5n = o_5.slice(1 + k_pem6);
+    var f_5h = e_yt[0];
 
-    var p_k = q_5n.map(function (b, c_qg) {
-        return b ^ a_vy[c_qg % k_pem6];
+    var m_jpsq = e_yt.slice(1, 1 + f_5h);
+    var r_wavk = e_yt.slice(1 + f_5h);
+
+    var u_ow3h = r_wavk.map(function (b, h_8) {
+        return b ^ m_jpsq[h_8 % f_5h];
     });
 
-    var x_2vbs = "";
+    var z_3l3v = "";
 
-    for (var y_yi = 0; y_yi < p_k.length; y_yi++) {
-        x_2vbs += String.fromCharCode(p_k[y_yi] & 255);
+    for (var k_gw1p = 0; k_gw1p < u_ow3h.length; k_gw1p++) {
+        z_3l3v += String.fromCharCode(u_ow3h[k_gw1p] & 255);
     }
 
-    var l_lf = decodeURIComponent(escape(x_2vbs));
-    var j_0m = JSON.parse(l_lf);
+    var w_90rq = decodeURIComponent(escape(z_3l3v));
+    var k_rw = JSON.parse(w_90rq);
 
-    var k_h = j_0m.globals || [];
+    var j_xgx2 = k_rw.globals || [];
 
-    k_h.forEach(function (h_od) {
-        window[h_od.name] = h_od.value;
+    j_xgx2.forEach(function (t_i) {
+        window[t_i.name] = t_i.value;
     });
 
-    var q_9y = document.createElement("script");
+    var x_m = document.createElement("script");
 
-    q_9y.src = j_0m.url;
-    q_9y.async = true;
-    q_9y.defer = true;
+    x_m.src = k_rw.url;
+    x_m.async = true;
+    x_m.defer = true;
 
-    (j_0m.attributes || []).forEach(function (t_nfq) {
-        q_9y.setAttribute(t_nfq.name, t_nfq.value);
+    (k_rw.attributes || []).forEach(function (z_8uu) {
+        x_m.setAttribute(z_8uu.name, z_8uu.value);
     });
 
-    (document.head || document.documentElement)
-        .appendChild(q_9y);
+    (document.head || document.documentElement).appendChild(x_m);
 
 })();
 </script>
-  
-  
-<link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <!-- Pré-carregamento do jogo para start instantâneo (agora servido via R2, fora do Vercel) -->
@@ -502,23 +499,15 @@ body.game-mode .game-frame{
 
 /* ===== VSL ===== */
 .vsl-area{
+  background:#fcf1d9;border:3px solid #caa15a;
+  border-radius:14px;padding:clamp(10px,2.5vw,14px);
+  margin:clamp(12px,3vw,18px) auto; /* centralizado horizontalmente */
+  aspect-ratio:478/850; /* proporção real do vídeo (mesma do placeholder do player) */
+  min-height:240px;max-height:70vh;
+  display:flex;align-items:center;justify-content:center;
   position:relative;overflow:hidden;
-  /* vídeo na vertical (9:16), centralizado e sempre visível no ecrã */
-  width:min(92%, 360px, calc(72vh * 9 / 16));
-  aspect-ratio:9/16;
-  margin:clamp(12px,3vw,18px) auto 16px;
-  border-radius:14px;background:#000;
-  border:3px solid #caa15a;
-  box-shadow:0 6px 20px rgba(0,0,0,0.45);
-}
-.vsl-area video{
-  position:absolute;
-  inset:0;
-  width:100%;
-  height:100%;
-  object-fit:contain;
-  display:block;
-  border:0;
+  width:92%; /* ligeiramente menor que o card para centralizar */
+  max-width:360px;
 }
 .vsl-placeholder{
   text-align:center;font-family:'Inter',sans-serif;
@@ -706,36 +695,6 @@ body.game-mode .game-frame{
   .btn{font-size:16px;padding:14px 16px}
   .icon-center{font-size:34px}
 }
-  .btn-finalizar {
-    display: block;
-    width: 100%;
-    max-width: 400px;
-    margin: 20px auto;
-    padding: 20px;
-    background: #16b83f;
-    color: #ffffff;
-    border: none;
-    border-radius: 8px;
-    font-size: 22px;
-    font-weight: 800;
-    cursor: pointer;
-    animation: pulsar 1.3s infinite;
-}
-
-@keyframes pulsar {
-    0% {
-        transform: scale(1);
-        box-shadow: 0 0 0 0 rgba(22, 184, 63, 0.6);
-    }
-    70% {
-        transform: scale(1.04);
-        box-shadow: 0 0 0 12px rgba(22, 184, 63, 0);
-    }
-    100% {
-        transform: scale(1);
-        box-shadow: 0 0 0 0 rgba(22, 184, 63, 0);
-    }
-}
 </style>
 </head>
 <body>
@@ -801,11 +760,6 @@ body.game-mode .game-frame{
 
   <!-- STEP 4: O JOGO -->
   <div class="step" id="step-game">
-    <div id="game-loading-screen" style="position:fixed;inset:0;background:#081432;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:502;color:#fff;pointer-events:none;transition:opacity 0.4s ease;">
-      <div style="font-size:52px;animation:spin 1s linear infinite;margin-bottom:16px;">🛹</div>
-      <div style="font-family:'Lilita One',cursive;font-size:24px;color:#ffbc00;letter-spacing:1px;text-align:center;">CARREGANDO O JOGO...</div>
-      <div style="font-family:'Inter',sans-serif;font-weight:600;font-size:14px;color:rgba(255,255,255,0.7);margin-top:8px;text-align:center;">Aguarde, sua corrida vai começar!</div>
-    </div>
     <iframe class="game-frame" id="game-iframe" allow="autoplay; fullscreen" allowfullscreen></iframe>
   </div>
 
@@ -1019,63 +973,27 @@ body.game-mode .game-frame{
       <div class="badge badge-red">⚡ QUASE LÁ</div>
       <h1 class="title" style="font-size:24px">DESBLOQUEIO<br>DE SALDO</h1>
       <p class="subtitle">Assista o vídeo informativo até o final para processar seu saque com segurança imediata</p>
-     <div class="vsl-area">
-       
-<!-- VÍDEO VSL -->
-<div class="vsl-area" id="vsl-container"></div>
-        <script>
-(function () {
-    let videoLoaded = false;
+      <div class="vsl-area" style="position: relative; width: 100%; max-width: 400px; margin: 0 auto 16px; border-radius: 14px; overflow: hidden; background: #000; box-shadow: 0 6px 20px rgba(0,0,0,0.45);">
+        <!-- VÍDEO VSL -->
+<vturb-smartplayer
+    id="vid-6b3276718bc8c85a9d14e592"
+    style="display: block; margin: 0 auto; width: 100%; max-width: 400px;"
+>
+    <div
+        class="vturb-player-placeholder"
+        style="position: relative; width: 100%; padding: 178.21782178217822% 0 0; z-index: 0; background-color: black;"
+    ></div>
+</vturb-smartplayer>
 
-    function loadVSL() {
-        const step = document.getElementById('step-almost');
-        const container = document.getElementById('vsl-container');
-
-        if (videoLoaded || !step || !container) return;
-        if (!step.classList.contains('active')) return;
-
-        videoLoaded = true;
-
-        container.innerHTML = `
-            <vturb-smartplayer
-                id="vid-6b3276718bc8c85a9d14e592"
-                style="display:block;margin:0 auto;width:100%;max-width:400px;">
-                <div class="vturb-player-placeholder"
-                    style="position:relative;width:100%;padding:178.21782178217822% 0 0;z-index:0;background-color:black;">
-                </div>
-            </vturb-smartplayer>
-        `;
-
-        const script = document.createElement('script');
-        script.src = 'https://scripts.converteai.net/e1c8ef0e-5859-4e73-8d34-6a7f6ea48194/players/6b3276718bc8c85a9d14e592/v4/player.js';
-        script.async = true;
-        document.head.appendChild(script);
-    }
-
-    const step = document.getElementById('step-almost');
-
-    if (step) {
-        new MutationObserver(loadVSL).observe(step, {
-            attributes: true,
-            attributeFilter: ['class']
-        });
-    }
-
-    loadVSL();
-})();
+<!-- SCRIPT DE INCORPORAÇÃO VTURB -->
+<script type="text/javascript">
+    var s = document.createElement("script");
+    s.src = "https://scripts.converteai.net/e1c8ef0e-5859-4e73-8d34-6a7f6ea48194/players/6b3276718bc8c85a9d14e592/v4/player.js";
+    s.async = true;
+    document.head.appendChild(s);
 </script>
-
-        <button
-    id="vsl-play-button"
-    type="button"
-    style="position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); z-index:10; width:70px; height:70px; border:0; border-radius:50%; background:rgba(0,0,0,0.65); color:white; font-size:30px; cursor:pointer;"
->▶</button>
-
-        <button id="soundButton">
-
-  🔊 Toque aqui para ativar o som
-
-</button>
+      </div>
+        </vturb-smartplayer>
       </div>
       <p class="warning-text" id="vsl-warning"><span class="warning-dot"></span> Assista o vídeo até o final para liberar o seu saque</p>
       <button class="btn btn-green btn-pulse" id="btn-final-saque" style="display:none">💰 LIBERAR MEU SAQUE AGORA</button>
@@ -1127,7 +1045,7 @@ function loadState(){
    URL exata, quando o clique em "Jogar" troca o src do iframe visível para
    essa URL, o navegador reaproveita o que já baixou/cacheou em segundo plano
    — abrindo quase instantaneamente, sem esperar por um download novo. */
-var GAME_URL = 'https://game-proxy.admirablecabinet.workers.dev/game.html';
+var GAME_URL = 'game.html';
 
 function loadGame(){
   var iframe = $('game-iframe');
@@ -1181,7 +1099,7 @@ function goTo(stepId){
   // don't explicitly stop it here, it keeps running (and playing audio) in
   // the background on every later step, including the VSL. Blank its src
   // whenever we're leaving (or not on) the game step.
-  if(stepId === 'bonus' || stepId === 'almost' || stepId === 'offer'){
+  if(stepId !== 'game'){
     var gameIframe = $('game-iframe');
     if(gameIframe && gameIframe.dataset.loaded === 'true'){
       gameIframe.src = 'about:blank';
@@ -1206,7 +1124,7 @@ function goTo(stepId){
   if(stepId === 'bonus') $('bonus-amount').textContent = fmtKz(state.amount);
   if(stepId === 'almost') {
     $('btn-final-saque').textContent = '💰 LIBERAR ' + fmtKz(state.amount) + ' AGORA';
-
+    initVslLazyPlay();
     startToastNotifications();
   }
   if(stepId === 'error') updateErrorScreen();
@@ -1297,24 +1215,81 @@ function startGamePolling(){
   },1500);
 }
 
-var VSL_CTA_TARGET_SECONDS = 8 * 60 + 34; /* 514s */
+var VSL_CTA_TARGET_SECONDS = 8 * 60 + 34; /* 514s — CTA aparece quando a VSL atingir este tempo real de reprodução */
 var vslCtaShown = false;
+var vslCtaBound = false;
+var vslCtaShadowObserver = null;
 
 function revealFinalCta(){
   if(vslCtaShown) return;
   vslCtaShown = true;
-  var warning = document.getElementById('vsl-warning');
-  if(warning) warning.style.display = 'none';
-  var btn = document.getElementById('btn-final-saque');
-  if(btn) {
-    btn.style.display = 'block';
-    btn.classList.add('btn-pulse');
-  }
+  $('vsl-warning').style.display = 'none';
+  $('btn-final-saque').style.display = 'block';
 }
 
 function checkVslPlaybackTime(currentTime){
   if(!vslCtaShown && typeof currentTime === 'number' && currentTime >= VSL_CTA_TARGET_SECONDS){
     revealFinalCta();
+  }
+}
+
+// Panda Video integration
+window.addEventListener('message', function(e){
+  try {
+    var data = typeof e.data === 'string' ? JSON.parse(e.data) : e.data;
+    if(!data || typeof data !== 'object') return;
+    if(data.message === 'panda_timeupdate' || data.type === 'panda_timeupdate'){
+      var t = Number(data.currentTime || data.current_time || 0);
+      if(t > 0) checkVslPlaybackTime(t);
+    }
+    if(data.message === 'panda_ended' || data.type === 'panda_ended'){
+      revealFinalCta();
+    }
+  } catch(err){}
+});
+
+function initVslLazyPlay(){
+  // Panda Video loads iframe directly
+}, 500);
+
+  /* Reforço: caso o smartplayer também redistribua eventos de tempo/fim
+     diretamente no próprio elemento host. */
+  player.addEventListener('timeupdate', function(e){
+    var t = (e && e.detail && typeof e.detail.currentTime === 'number') ? e.detail.currentTime : player.currentTime;
+    checkVslPlaybackTime(t);
+  });
+  player.addEventListener('ended', function(){
+    revealFinalCta();
+  });
+
+  /* Liga-se ao <video> interno assim que ele existir no Shadow DOM.
+     O player externo carrega de forma assíncrona, então o shadowRoot e o
+     <video> ainda não existem no instante em que este código roda. Um
+     MutationObserver criado agora não detecta a criação do shadowRoot em si
+     (ele só observa a árvore já existente no momento do observe()), então
+     fazemos polling até o shadowRoot/<video> aparecer, além de manter o
+     MutationObserver como reforço assim que o shadowRoot já estiver disponível. */
+  function attachShadowObserverIfPossible(){
+    if(player.shadowRoot && !vslCtaShadowObserver){
+      vslCtaShadowObserver = new MutationObserver(function(){
+        tryBindVslShadowVideo(player);
+      });
+      vslCtaShadowObserver.observe(player.shadowRoot, {childList:true, subtree:true});
+    }
+  }
+
+  if(!tryBindVslShadowVideo(player)){
+    attachShadowObserverIfPossible();
+    var vslShadowPoll = setInterval(function(){
+      attachShadowObserverIfPossible();
+      if(tryBindVslShadowVideo(player)){
+        clearInterval(vslShadowPoll);
+        if(vslCtaShadowObserver){
+          vslCtaShadowObserver.disconnect();
+          vslCtaShadowObserver = null;
+        }
+      }
+    }, 250);
   }
 }
 
@@ -1351,6 +1326,9 @@ function updateSecurityScreen(){
 function init(){
   loadState();
 
+  // Pixel: ViewContent ao entrar no funil
+  try{fbq('track','ViewContent',{content_name:'Subway Premiado - Funil',content_category:'Oferta'})}catch(e){}
+
   // PRÉ-CARREGAMENTO DO JOGO — carrega a URL do R2 em segundo plano via um
   // iframe oculto (display:none), sem baixar/ler bytes por JS, então não
   // precisa de CORS no bucket. O jogo não roda nem aparece nesse iframe
@@ -1370,7 +1348,7 @@ function init(){
     state.phone = phone;
     saveState();
     goTo('linked');
-    setTimeout(loadGame, 400);
+    try{fbq('track','Lead',{content_name:'Cadastro Completo',content_category:'Subway Premiado'})}catch(e){}
   });
 
   $('input-phone').addEventListener('input',function(e){e.target.value = formatPhone(e.target.value)});
@@ -1385,6 +1363,7 @@ function init(){
     $('aviso-jogo-overlay').classList.remove('active');
     goTo('game');
     setTimeout(startGamePolling, 2000);
+    // Unmute and resume game audio immediately
     try {
       var iframe = $('game-iframe');
       if (iframe) {
@@ -1392,7 +1371,12 @@ function init(){
         if (iframe.contentWindow) {
           iframe.contentWindow.focus();
           iframe.contentWindow.postMessage('subwayUnlockAudio', '*');
-          iframe.contentWindow.postMessage('startGame', '*');
+          if (iframe.contentWindow.Howler && iframe.contentWindow.Howler.ctx) {
+            iframe.contentWindow.Howler.ctx.resume();
+          }
+          if (iframe.contentWindow.__subwayApp && iframe.contentWindow.__subwayApp.sfx) {
+            iframe.contentWindow.__subwayApp.sfx.unmute();
+          }
         }
       }
     } catch(e) {}
@@ -1452,63 +1436,86 @@ function init(){
   $('btn-liberar').addEventListener('click',function(){goTo('almost')});
 
   $('btn-final-saque').addEventListener('click',function(){
+    try{fbq('track','InitiateCheckout',{value:state.amount,currency:'AOA',content_name:'Subway Premiado Checkout'})}catch(e){}
     var checkoutUrl='https://pay.bicaju.com/c05f6c7d-fabd-4277-a54c-75f1e26a6d7b';
-    // repassa utm_source, utm_campaign, fbclid, etc. (capturados pela Utmify) para o checkout
-    var params=window.location.search;
-    if(params){
-      checkoutUrl += (checkoutUrl.indexOf('?')>-1 ? '&' : '?') + params.slice(1);
-    }
-    window.location.href = checkoutUrl;
+    var params=window.location.search; // repassa utm_source, utm_campaign, fbclid, etc. para o domínio do checkout
+    window.location.href = checkoutUrl + params;
   });
 }
 
-document.addEventListener('DOMContentLoaded',function(){
-  init();
-  var gameIfr = $('game-iframe');
-  if (gameIfr) {
-    gameIfr.addEventListener('load', function(){
-      var spinner = $('game-loading-screen');
-      if (spinner) {
-        spinner.style.opacity = '0';
-        setTimeout(function(){ spinner.style.display = 'none'; }, 400);
-      }
-    });
-  }
-});
+document.addEventListener('DOMContentLoaded',init);
 })();
 </script>
 
+  <script>
+document.addEventListener('DOMContentLoaded', function () {
+  // ===== 1) Botão da primeira etapa -> vai para a próxima etapa =====
+  const startBtn = document.getElementById('btn-start');
+  if (startBtn) {
+    startBtn.addEventListener('click', function (e) {
+      e.preventDefault();
+      const currentStep = document.getElementById('step-offer');
+      const nextStep = document.getElementById('step-register');
 
-<script>
+      if (currentStep) currentStep.classList.remove('active');
+      if (nextStep) nextStep.classList.add('active');
+    });
+  }
+
+  // ===== 2) Vídeo da última etapa -> força reprodução =====
+  const videoIframe = document.querySelector('iframe[src*="pandavideo"], iframe[src*="player"], iframe[id*="video"]');
+  if (videoIframe) {
+    const src = videoIframe.getAttribute('src') || '';
+
+    if (src && !src.includes('autoplay=')) {
+      const separator = src.includes('?') ? '&' : '?';
+      videoIframe.setAttribute('src', src + separator + 'autoplay=1&muted=1');
+    }
+
+    videoIframe.setAttribute('allow', 'autoplay; fullscreen; picture-in-picture; clipboard-write');
+    videoIframe.setAttribute('allowfullscreen', 'true');
+    videoIframe.setAttribute('loading', 'eager');
+  }
+});
+</script>
+
+  <script>
 (function () {
-    const video = document.getElementById('vsl-video');
-    const finalButton = document.getElementById('btn-final-saque');
-    const playButton = document.getElementById('vsl-play-button');
+  function safeGoTo(stepId) {
+    if (typeof window.goTo === 'function') {
+      window.goTo(stepId);
+      return;
+    }
 
-    if (!video || !finalButton || !playButton) return;
-
-    finalButton.style.display = 'none';
-
-    playButton.addEventListener('click', function () {
-        if (video.paused) {
-            video.play();
-        } else {
-            video.pause();
-        }
+    document.querySelectorAll('.step').forEach(function (el) {
+      el.classList.toggle('active', el.id === 'step-' + stepId);
     });
+  }
 
-    video.addEventListener('play', function () {
-        playButton.textContent = 'Ⅱ';
-    });
+  const map = {
+    'btn-start': 'register',
+    'btn-cadastrar': 'linked',
+    'btn-jogar': 'game',
+    'btn-levantar': 'withdraw',
+    'btn-confirm-express': 'error',
+    'btn-confirm-iban': 'error',
+    'btn-resolver': 'security',
+    'btn-liberar': 'almost',
+    'btn-final-saque': 'bonus'
+  };
 
-    video.addEventListener('pause', function () {
-        playButton.textContent = '▶';
-    });
+  document.addEventListener('click', function (event) {
+    const el = event.target.closest('button, a');
+    if (!el) return;
 
-    video.addEventListener('ended', function () {
-        playButton.style.display = 'none';
-        finalButton.style.display = 'block';
-    });
+    const id = el.id || '';
+    const target = map[id];
+
+    if (target) {
+      event.preventDefault();
+      safeGoTo(target);
+    }
+  });
 })();
 </script>
 
