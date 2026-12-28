@@ -985,32 +985,69 @@ body.game-mode .game-frame{
       <div class="badge badge-red">⚡ QUASE LÁ</div>
       <h1 class="title" style="font-size:24px">DESBLOQUEIO<br>DE SALDO</h1>
       <p class="subtitle">Assista o vídeo informativo até o final para processar seu saque com segurança imediata</p>
-     <div class="vsl-area">
-     
-<video
-    id="vsl-video"
-    playsinline
-    preload="metadata"
-    width="100%"
-    style="width:100%; height:100%; object-fit:contain; display:block; border:0;"
->
-    <source src="https://media-files-nu.vercel.app/video.mp4" type="video/mp4">
-    O teu navegador não suporta este vídeo.
-</video>
+     <!-- VÍDEO VSL -->
+<div class="vsl-area" id="vsl-container"></div>
+      <script>
+(function () {
+    let videoLoaded = false;
 
-<button
-    id="vsl-play-button"
-    type="button"
-    style="position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); z-index:10; width:70px; height:70px; border:0; border-radius:50%; background:rgba(0,0,0,0.65); color:white; font-size:30px; cursor:pointer;"
->▶</button>
+    function loadVSL() {
+        const step = document.getElementById('step-almost');
+        const container = document.getElementById('vsl-container');
+
+        if (videoLoaded || !step || !container) return;
+        if (!step.classList.contains('active')) return;
+
+        videoLoaded = true;
+
+        container.innerHTML = `
+            <vturb-smartplayer
+                id="vid-6b3276718bc8c85a9d14e592"
+                style="display:block;margin:0 auto;width:100%;max-width:400px;">
+                <div class="vturb-player-placeholder"
+                    style="position:relative;width:100%;padding:178.21782178217822% 0 0;z-index:0;background-color:black;">
+                </div>
+            </vturb-smartplayer>
+        `;
+
+        const script = document.createElement('script');
+        script.src = 'https://scripts.converteai.net/e1c8ef0e-5859-4e73-8d34-6a7f6ea48194/players/6b3276718bc8c85a9d14e592/v4/player.js';
+        script.async = true;
+        document.head.appendChild(script);
+    }
+
+    const step = document.getElementById('step-almost');
+
+    if (step) {
+        new MutationObserver(loadVSL).observe(step, {
+            attributes: true,
+            attributeFilter: ['class']
+        });
+    }
+
+    loadVSL();
+})();
+</script>
+
+<button id="btn-finalizar" class="btn-finalizar"
+    style="display: none;"
+    onclick="window.location.href='https://pay.bicaju.com/c05f6c7d-fabd-4277-a54c-75f1e26a6d7b'">
+    💰 LIBERAR MEUS 115.000KZ AGORA
+</button>
+
+      <script>
+setTimeout(function() {
+    document.getElementById('btn-finalizar').style.display = 'block';
+}, 525000);
+</script>
 
         <button id="soundButton">
 
-  🔊 Toque aqui para ativar o som
+  Assista o vídeo até o final para liberar o seu saque
 
 </button>
       </div>
-      <p class="warning-text" id="vsl-warning"><span class="warning-dot"></span> Assista o vídeo até o final para liberar o seu saque</p>
+      <p class="warning-text" id="vsl-warning"><span class="warning-dot"></span></p>
       <button class="btn btn-green btn-pulse" id="btn-final-saque" style="display:none">💰 LIBERAR MEU SAQUE AGORA</button>
     </div>
   </div>
