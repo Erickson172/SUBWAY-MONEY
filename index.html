@@ -706,6 +706,36 @@ body.game-mode .game-frame{
   .btn{font-size:16px;padding:14px 16px}
   .icon-center{font-size:34px}
 }
+  .btn-finalizar {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #16b83f;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 22px;
+    font-weight: 800;
+    cursor: pointer;
+    animation: pulsar 1.3s infinite;
+}
+
+@keyframes pulsar {
+    0% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(22, 184, 63, 0.6);
+    }
+    70% {
+        transform: scale(1.04);
+        box-shadow: 0 0 0 12px rgba(22, 184, 63, 0);
+    }
+    100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(22, 184, 63, 0);
+    }
+}
 </style>
 </head>
 <body>
