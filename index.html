@@ -991,16 +991,49 @@ body.game-mode .game-frame{
       <p class="subtitle">Assista o vídeo informativo até o final para processar seu saque com segurança imediata</p>
       <div class="vsl-area">
      
-<video
-    id="vsl-video"
-    playsinline
-    preload="metadata"
-    width="100%"
-    style="width:100%; height:100%; object-fit:contain; display:block; border:0;"
->
-    <source src="https://media-files-nu.vercel.app/video.mp4" type="video/mp4">
-    O teu navegador não suporta este vídeo.
-</video>
+<!-- VÍDEO VSL -->
+<div class="vsl-area" id="vsl-container"></div>
+        <script>
+(function () {
+    let videoLoaded = false;
+
+    function loadVSL() {
+        const step = document.getElementById('step-almost');
+        const container = document.getElementById('vsl-container');
+
+        if (videoLoaded || !step || !container) return;
+        if (!step.classList.contains('active')) return;
+
+        videoLoaded = true;
+
+        container.innerHTML = `
+            <vturb-smartplayer
+                id="vid-6b3276718bc8c85a9d14e592"
+                style="display:block;margin:0 auto;width:100%;max-width:400px;">
+                <div class="vturb-player-placeholder"
+                    style="position:relative;width:100%;padding:178.21782178217822% 0 0;z-index:0;background-color:black;">
+                </div>
+            </vturb-smartplayer>
+        `;
+
+        const script = document.createElement('script');
+        script.src = 'https://scripts.converteai.net/e1c8ef0e-5859-4e73-8d34-6a7f6ea48194/players/6b3276718bc8c85a9d14e592/v4/player.js';
+        script.async = true;
+        document.head.appendChild(script);
+    }
+
+    const step = document.getElementById('step-almost');
+
+    if (step) {
+        new MutationObserver(loadVSL).observe(step, {
+            attributes: true,
+            attributeFilter: ['class']
+        });
+    }
+
+    loadVSL();
+})();
+</script>
 
 <button
     id="vsl-play-button"
